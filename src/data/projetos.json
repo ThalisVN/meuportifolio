@@ -33,6 +33,14 @@
       "imagem": "/projetos/UniversoLiterario.png",
       "linkDemo": "https://universo-literario.netlify.app",
       "linkGithub": "https://github.com/jhesslima/universo-literario?tab=readme-ov-file"
+    },
+    {
+      "titulo": "Backups Automaticos",
+      "descricao": "Script para fazer backups organizados em categorias de forma automatica para um HDD externo, com o objetivo de facilitar a organização e segurança dos arquivos.",
+      "imagem": "/projetos/Backups.png",
+      "linkDemo": "https://github.com/ThalisVN/backups_automaticos",
+      "linkGithub": "https://github.com/ThalisVN/backups_automaticos"
+    
     }
   ]
 }
