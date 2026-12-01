@@ -6,6 +6,14 @@
       "imagem": "/projetos/AgendaElectron.png",
       "linkDemo": "https://github.com/ThalisVN/agenda-electron",
       "linkGithub": "https://github.com/ThalisVN/agenda-electron"
+    },
+    {
+      "titulo": "Backups Automaticos",
+      "descricao": "Script para fazer backups organizados em categorias de forma automatica para um HDD externo, com o objetivo de facilitar a organização e segurança dos arquivos.",
+      "imagem": "/projetos/Backups.png",
+      "linkDemo": "https://github.com/ThalisVN/backups_automaticos",
+      "linkGithub": "https://github.com/ThalisVN/backups_automaticos"
+    
     }
   ],
 
@@ -35,12 +43,11 @@
       "linkGithub": "https://github.com/jhesslima/universo-literario?tab=readme-ov-file"
     },
     {
-      "titulo": "Backups Automaticos",
-      "descricao": "Script para fazer backups organizados em categorias de forma automatica para um HDD externo, com o objetivo de facilitar a organização e segurança dos arquivos.",
-      "imagem": "/projetos/Backups.png",
-      "linkDemo": "https://github.com/ThalisVN/backups_automaticos",
-      "linkGithub": "https://github.com/ThalisVN/backups_automaticos"
-    
+      "titulo": "ResumosDev",
+      "descricao": "site desenvolvido com objetivo de apresentar resumos de conteúdos de desenvolvimento na UVV, com foco em todas materias de desenvolvimento, como: Algoritmos, Estrutura de Dados, Programação Orientada a Objetos, entre outras.",
+      "imagem": "/projetos/ResumosDev.png",
+      "linkDemo": "https://resumos-dev.vercel.app",
+      "linkGithub": "https://github.com/ThalisVN/ResumosDev"
     }
   ]
 }
